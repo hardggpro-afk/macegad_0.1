@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "vanillaflow",
+  "version": "${version}",
+  "name": "VanillaFlow",
+  "description": "A conservative performance diagnostics foundation for Minecraft 26.3. FastStart measurements are enabled; no vanilla gameplay or visual features are disabled.",
+  "authors": ["VanillaFlow Team"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.vanillaflow.VanillaFlowClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
